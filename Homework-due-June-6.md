@@ -11,10 +11,3 @@ Pixy CMUcam5 Sensor
 Barcode Reader/Scanner Module - CCD Camera - USB Interface
 MyoWare Muscle Sensor
 
-Sensors:
-
-Functions:
-
-Stepper Motors and Servo Motors:
-
-
